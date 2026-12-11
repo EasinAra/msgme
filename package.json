@@ -1,0 +1,17 @@
+{
+  "name": "msgme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny website anyone can use to message you \u2014 with a private inbox to reply.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}

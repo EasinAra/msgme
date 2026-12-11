@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: msgme
+    runtime: node
+    plan: free
+    buildCommand: "npm install --omit=dev"
+    startCommand: "node server.js"
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 24.9.0
+      - key: OWNER_NAME
+        value: Easin
+      - key: OWNER_TAGLINE
+        value: Send me anything — I read everything and I always reply.
+      - key: ADMIN_PASS
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      # Postgres connection string (e.g. from Neon). Without it the app uses
+      # local SQLite, which Render's free tier wipes on every restart.
+      - key: DATABASE_URL
+        sync: false
