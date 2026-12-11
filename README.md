@@ -41,10 +41,10 @@ instead. Both plans are free indefinitely and need no payment method.
 1. Push this folder to a GitHub repo (private is fine).
 2. Open <https://render.com/deploy?repo=https://github.com/EasinAra/msgme> — it reads the `render.yaml` blueprint automatically.
 3. When asked for secrets, set `ADMIN_PASS` (your passcode for `/admin`) and later `DATABASE_URL` (Neon connection string).
-3. Neon (neon.tech) → sign in with GitHub → **New project**.
-4. In Neon, open **Connect** and copy the **pooled** connection string
+4. Neon (neon.tech) → sign in with GitHub → **New project**.
+5. In Neon, open **Connect** and copy the **pooled** connection string
    (`…-pooler.…neon.tech/neondb?sslmode=require`).
-5. In Render → your service → **Environment** → add `DATABASE_URL` = that string, save.
+6. In Render → your service → **Environment** → add `DATABASE_URL` = that string, save.
    Render redeploys and creates the tables on boot.
 6. Your site is at `https://<service>.onrender.com`.
 
