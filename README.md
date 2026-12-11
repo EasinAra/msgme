@@ -39,8 +39,8 @@ free Postgres **expires after 30 days**, so the messages live in a free Neon Pos
 instead. Both plans are free indefinitely and need no payment method.
 
 1. Push this folder to a GitHub repo (private is fine).
-2. Render → **New → Blueprint** → pick the repo. `render.yaml` configures everything.
-   Set `ADMIN_PASS` when prompted.
+2. Open <https://render.com/deploy?repo=https://github.com/EasinAra/msgme> — it reads the `render.yaml` blueprint automatically.
+3. When asked for secrets, set `ADMIN_PASS` (your passcode for `/admin`) and later `DATABASE_URL` (Neon connection string).
 3. Neon (neon.tech) → sign in with GitHub → **New project**.
 4. In Neon, open **Connect** and copy the **pooled** connection string
    (`…-pooler.…neon.tech/neondb?sslmode=require`).
