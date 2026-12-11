@@ -46,7 +46,7 @@ instead. Both plans are free indefinitely and need no payment method.
    (`…-pooler.…neon.tech/neondb?sslmode=require`).
 6. In Render → your service → **Environment** → add `DATABASE_URL` = that string, save.
    Render redeploys and creates the tables on boot.
-6. Your site is at `https://<service>.onrender.com`.
+7. Your site is at `https://<service>.onrender.com`.
 
 Notes on the free tier: the service sleeps after 15 minutes idle and takes ~30–60 s to
 wake on the next visit. That's normal. Any host with Node and a persistent Postgres (or
